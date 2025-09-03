@@ -1,0 +1,206 @@
+/* 🌍 Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden;   /* Horizontal scroll remove */
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.app {
+  height: 100vh;
+  width: 100vw;
+  background: linear-gradient(135deg, #590e0e00, #62767b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* To-do box */
+.todo-container {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  width: 400px;
+  text-align: center;
+}
+
+/* 📝 Card Container */
+.todo-container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  padding: 30px 25px;
+  border-radius: 15px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.25);
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+  color: #fff;
+  transition: transform 0.3s ease;
+}
+
+.todo-container:hover {
+  transform: translateY(-4px);
+}
+
+/* 🔖 Heading */
+.todo-container h1 {
+  margin-bottom: 20px;
+  color: #fff;
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+
+/* 🖊 Input & Button */
+.input-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.input-section input[type="text"] {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+}
+
+.input-section input[type="color"] {
+  border: none;
+  background: none;
+  cursor: pointer;
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  padding: 0;
+}
+
+.input-section button {
+  background: #8e44ad;
+  color: white;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+  font-weight: bold;
+}
+
+.input-section button:hover {
+  background: #732d91;
+}
+
+/* 📭 Empty text */
+.empty-text {
+  margin-top: 20px;
+  color: #ddd;
+  font-style: italic;
+  font-size: 14px;
+}
+
+/* ✅ Task List */
+.task-list {
+  list-style: none;
+  margin-top: 15px;
+  padding: 0;
+}
+
+.task-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  background: #f9f9f9;
+  color: #333;
+  font-size: 15px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.view-btn {
+   color: #16e005;
+}
+
+.edit-btn {
+   color: #2c82f6;
+}
+
+.delete-btn {
+   color: #e74c3c;
+}
+
+.task-text {
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.task-actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.task-list li:hover {
+  transform: scale(1.02);
+  background: #f1f1f1;
+}
+
+/* 📌 Completed Task */
+.task-list li.completed span {
+  text-decoration: line-through;
+  color: #888;
+  font-style: italic;
+}
+
+/* ✏️ Delete & Edit Buttons */
+.task-list button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 6px;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.task-list button:hover {
+  transform: scale(1.2);
+}
+
+.task-list button:first-of-type {
+  color: #2c82f6; /* Edit button blue */
+}
+
+.task-list button:last-of-type {
+  color: #e74c3c; /* Delete button red */
+}
+
+/* 📱 Responsive */
+@media (max-width: 500px) {
+  .todo-container {
+    padding: 20px 15px;
+  }
+  .input-section input[type="text"] {
+    font-size: 14px;
+  }
+  .task-list li {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
